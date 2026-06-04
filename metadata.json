@@ -1,0 +1,6 @@
+{
+  "name": "IT Support Agent",
+  "description": "An interactive, intelligent IT diagnostic and helpdesk agent resolving VPN, printer, password, internet, and Outlook configuration issues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
